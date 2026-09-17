@@ -1,0 +1,17 @@
+# Environnement de référence du projet 12 (ONCFM, détection de faux billets)
+# Le modèle modele_detection_billets.joblib a été sérialisé avec scikit-learn 1.6.1.
+# L'application fonctionne avec des versions ultérieures : scikit-learn
+# émet alors un avertissement de compatibilité, sans conséquence sur les prédictions.
+# L'application se lance avec : streamlit run Lippens_Charles_2_Application_082026.py
+# L'application terminal, en repli, se lance avec :
+#   python Lippens_Charles_2_Application_terminal_082026.py --input billets_production.csv
+
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.6.1
+statsmodels==0.14.6
+matplotlib==3.10.7
+seaborn==0.13.2
+joblib==1.5.2
+streamlit==1.63.0
